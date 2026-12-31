@@ -1,0 +1,1 @@
+retro ALL=(root) NOPASSWD: /opt/retropc/tools/import-usb.sh, /usr/bin/systemctl reboot, /usr/bin/systemctl poweroff, /bin/systemctl reboot, /bin/systemctl poweroff

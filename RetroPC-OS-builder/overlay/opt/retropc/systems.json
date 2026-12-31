@@ -1,0 +1,871 @@
+{
+ "version": "1.0",
+ "systems": [
+  {
+   "id": "ibmpc",
+   "name": "IBM PC / MS-DOS",
+   "maker": "IBM y compatibles",
+   "year": "1981-1995",
+   "cpu": "Intel 8088 - 486",
+   "emulator": "DOSBox",
+   "colors": [
+    "#1f70c1",
+    "#9fb3c8",
+    "#1f70c1"
+   ],
+   "extensions": [
+    ".exe",
+    ".com",
+    ".bat",
+    ".conf",
+    ".zip",
+    ".pc"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "Juegos: carpeta 'Nombre.pc' con dosbox.bat dentro, un .zip o un .exe suelto. 'Iniciar sin disco' abre el DOS.",
+   "perf": 4,
+   "binary": [
+    "dosbox",
+    "dosbox-x",
+    "dosbox-staging"
+   ],
+   "dirs": true
+  },
+  {
+   "id": "c64",
+   "name": "Commodore 64",
+   "maker": "Commodore",
+   "year": "1982",
+   "cpu": "MOS 6510 @ 1 MHz",
+   "emulator": "VICE (x64sc)",
+   "colors": [
+    "#6c5eb5",
+    "#a1a1f0",
+    "#6c5eb5"
+   ],
+   "extensions": [
+    ".d64",
+    ".g64",
+    ".t64",
+    ".tap",
+    ".prg",
+    ".p00",
+    ".crt",
+    ".d71",
+    ".d81",
+    ".zip",
+    ".gz"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "",
+   "perf": 4,
+   "binary": [
+    "x64sc",
+    "x64"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "vic20",
+   "name": "Commodore VIC-20",
+   "maker": "Commodore",
+   "year": "1980",
+   "cpu": "MOS 6502 @ 1 MHz",
+   "emulator": "VICE (xvic)",
+   "colors": [
+    "#e8e0c8",
+    "#8a5a2b",
+    "#e8e0c8"
+   ],
+   "extensions": [
+    ".d64",
+    ".tap",
+    ".prg",
+    ".crt",
+    ".20",
+    ".40",
+    ".60",
+    ".a0",
+    ".b0",
+    ".zip"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "",
+   "perf": 5,
+   "binary": [
+    "xvic"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "c128",
+   "name": "Commodore 128",
+   "maker": "Commodore",
+   "year": "1985",
+   "cpu": "MOS 8502 + Z80",
+   "emulator": "VICE (x128)",
+   "colors": [
+    "#4a4a4a",
+    "#a1a1f0",
+    "#4a4a4a"
+   ],
+   "extensions": [
+    ".d64",
+    ".d71",
+    ".d81",
+    ".prg",
+    ".tap",
+    ".zip"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "",
+   "perf": 3,
+   "binary": [
+    "x128"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "pet",
+   "name": "Commodore PET",
+   "maker": "Commodore",
+   "year": "1977",
+   "cpu": "MOS 6502 @ 1 MHz",
+   "emulator": "VICE (xpet)",
+   "colors": [
+    "#2d2d2d",
+    "#33ff66",
+    "#2d2d2d"
+   ],
+   "extensions": [
+    ".d64",
+    ".prg",
+    ".tap",
+    ".zip"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "",
+   "perf": 5,
+   "binary": [
+    "xpet"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "plus4",
+   "name": "Commodore 16 / Plus/4",
+   "maker": "Commodore",
+   "year": "1984",
+   "cpu": "MOS 7501",
+   "emulator": "VICE (xplus4)",
+   "colors": [
+    "#222",
+    "#d8d8d8",
+    "#222"
+   ],
+   "extensions": [
+    ".d64",
+    ".prg",
+    ".tap",
+    ".crt",
+    ".zip"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "",
+   "perf": 4,
+   "binary": [
+    "xplus4"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "amiga",
+   "name": "Commodore Amiga",
+   "maker": "Commodore",
+   "year": "1985",
+   "cpu": "Motorola 68000 @ 7 MHz",
+   "emulator": "Amiberry / FS-UAE",
+   "colors": [
+    "#e53935",
+    "#ffffff",
+    "#1e5aa8"
+   ],
+   "extensions": [
+    ".adf",
+    ".adz",
+    ".dms",
+    ".ipf",
+    ".hdf",
+    ".lha",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "amiga/kick13.rom",
+     "desc": "Kickstart 1.3 (A500) - opcional, si no se usa AROS",
+     "required": false
+    },
+    {
+     "file": "amiga/kick31.rom",
+     "desc": "Kickstart 3.1 (A1200) - opcional",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "Sin Kickstart arranca con AROS (libre); muchos juegos exigen el Kickstart original.",
+   "perf": 3,
+   "binary": [
+    "amiberry",
+    "fs-uae"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "apple2",
+   "name": "Apple II / IIe",
+   "maker": "Apple",
+   "year": "1977",
+   "cpu": "MOS 6502 @ 1 MHz",
+   "emulator": "LinApple / MAME",
+   "colors": [
+    "#5c3e8f",
+    "#3b6bd1",
+    "#4caf50",
+    "#ffd23f",
+    "#ff8c1a",
+    "#e53935"
+   ],
+   "extensions": [
+    ".dsk",
+    ".do",
+    ".po",
+    ".nib",
+    ".woz",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "mame/apple2e.zip",
+     "desc": "Solo si se usa MAME en lugar de LinApple",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 4,
+   "binary": [
+    "linapple",
+    "mame"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "zxspectrum",
+   "name": "Sinclair ZX Spectrum",
+   "maker": "Sinclair",
+   "year": "1982",
+   "cpu": "Zilog Z80 @ 3,5 MHz",
+   "emulator": "Fuse",
+   "colors": [
+    "#000000",
+    "#d7261e",
+    "#f7c600",
+    "#24a148",
+    "#00a0de"
+   ],
+   "extensions": [
+    ".tzx",
+    ".tap",
+    ".z80",
+    ".sna",
+    ".szx",
+    ".dsk",
+    ".trd",
+    ".scl",
+    ".rzx",
+    ".zip"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "",
+   "perf": 5,
+   "binary": [
+    "fuse-sdl",
+    "fuse"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "zx81",
+   "name": "Sinclair ZX81",
+   "maker": "Sinclair",
+   "year": "1981",
+   "cpu": "Zilog Z80 @ 3,25 MHz",
+   "emulator": "MAME",
+   "colors": [
+    "#111",
+    "#e0e0e0",
+    "#111"
+   ],
+   "extensions": [
+    ".p",
+    ".81",
+    ".tzx",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "mame/zx81.zip",
+     "desc": "ROM de MAME 'zx81'",
+     "required": true
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 4,
+   "binary": [
+    "mame"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "altair",
+   "name": "MITS Altair 8800",
+   "maker": "MITS",
+   "year": "1975",
+   "cpu": "Intel 8080 / Z80",
+   "emulator": "SIMH AltairZ80 (CP/M)",
+   "colors": [
+    "#2b4c7e",
+    "#c0c0c0",
+    "#d32f2f"
+   ],
+   "extensions": [
+    ".dsk",
+    ".ini"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "'Iniciar sin disco' arranca CP/M 2.2. Tus .dsk se montan en la unidad B:.",
+   "perf": 5,
+   "binary": [
+    "altairz80"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "atari800",
+   "name": "Atari 400/800/XL/XE",
+   "maker": "Atari",
+   "year": "1979",
+   "cpu": "MOS 6502C @ 1,79 MHz",
+   "emulator": "Atari800",
+   "colors": [
+    "#b5651d",
+    "#f4e3c1",
+    "#b5651d"
+   ],
+   "extensions": [
+    ".atr",
+    ".xex",
+    ".xfd",
+    ".cas",
+    ".car",
+    ".bin",
+    ".rom",
+    ".com",
+    ".atx",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "atari800/ATARIXL.ROM",
+     "desc": "SO original XL - opcional (incluye Altirra OS libre)",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 5,
+   "binary": [
+    "atari800"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "atarist",
+   "name": "Atari ST / STE",
+   "maker": "Atari",
+   "year": "1985",
+   "cpu": "Motorola 68000 @ 8 MHz",
+   "emulator": "Hatari + EmuTOS",
+   "colors": [
+    "#9e9e9e",
+    "#4caf50",
+    "#9e9e9e"
+   ],
+   "extensions": [
+    ".st",
+    ".msa",
+    ".stx",
+    ".dim",
+    ".ipf",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "atarist/tos.img",
+     "desc": "TOS original - opcional (incluye EmuTOS libre)",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 3,
+   "binary": [
+    "hatari"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "cpc",
+   "name": "Amstrad CPC 464/6128",
+   "maker": "Amstrad",
+   "year": "1984",
+   "cpu": "Zilog Z80A @ 4 MHz",
+   "emulator": "Caprice32 / MAME",
+   "colors": [
+    "#d32f2f",
+    "#2e7d32",
+    "#1565c0"
+   ],
+   "extensions": [
+    ".dsk",
+    ".sna",
+    ".cdt",
+    ".voc",
+    ".cpr",
+    ".zip"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "ROMs de Amstrad incluidas (Amstrad permite su distribucion). Escribe CAT y RUN\"programa\".",
+   "perf": 4,
+   "binary": [
+    "cap32",
+    "mame"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "msx",
+   "name": "MSX / MSX2",
+   "maker": "Consorcio MSX (ASCII/Microsoft)",
+   "year": "1983",
+   "cpu": "Zilog Z80A @ 3,58 MHz",
+   "emulator": "openMSX + C-BIOS",
+   "colors": [
+    "#0d47a1",
+    "#ffffff",
+    "#0d47a1"
+   ],
+   "extensions": [
+    ".rom",
+    ".mx1",
+    ".mx2",
+    ".dsk",
+    ".cas",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "msx/",
+     "desc": "BIOS reales de openMSX (systemroms) - opcional; necesarias para discos",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 3,
+   "binary": [
+    "openmsx"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "pc88",
+   "name": "NEC PC-8801",
+   "maker": "NEC",
+   "year": "1981",
+   "cpu": "NEC μPD780 (Z80) @ 4 MHz",
+   "emulator": "MAME",
+   "colors": [
+    "#263238",
+    "#90caf9",
+    "#263238"
+   ],
+   "extensions": [
+    ".d88",
+    ".88d",
+    ".t88",
+    ".cmt",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "mame/pc8801.zip",
+     "desc": "ROM de MAME 'pc8801'",
+     "required": true
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 2,
+   "binary": [
+    "mame"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "pc98",
+   "name": "NEC PC-9801",
+   "maker": "NEC",
+   "year": "1982",
+   "cpu": "Intel 8086 / V30",
+   "emulator": "MAME",
+   "colors": [
+    "#37474f",
+    "#80cbc4",
+    "#37474f"
+   ],
+   "extensions": [
+    ".d88",
+    ".fdi",
+    ".hdm",
+    ".fdd",
+    ".nfd",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "mame/pc9801f.zip",
+     "desc": "ROM de MAME 'pc9801f'",
+     "required": true
+    }
+   ],
+   "standalone": true,
+   "notes": "Experimental: muy exigente para una Raspberry Pi 2.",
+   "perf": 1,
+   "binary": [
+    "mame"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "mac",
+   "name": "Apple Macintosh (68k)",
+   "maker": "Apple",
+   "year": "1984-1995",
+   "cpu": "Motorola 68020/030/040",
+   "emulator": "Basilisk II / MAME",
+   "colors": [
+    "#5c3e8f",
+    "#3b6bd1",
+    "#4caf50",
+    "#ffd23f",
+    "#ff8c1a",
+    "#e53935"
+   ],
+   "extensions": [
+    ".dsk",
+    ".img",
+    ".hfv",
+    ".hda",
+    ".iso",
+    ".toast",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "mac/mac.rom",
+     "desc": "ROM de Macintosh II / IIci / Quadra (obligatoria)",
+     "required": true
+    },
+    {
+     "file": "mac/system.hfv",
+     "desc": "Disco de arranque con System 7 / Mac OS 8 (recomendado)",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 3,
+   "binary": [
+    "BasiliskII",
+    "mame"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "imac",
+   "name": "Apple iMac G3 (PowerPC)",
+   "maker": "Apple",
+   "year": "1998",
+   "cpu": "PowerPC 750 (G3)",
+   "emulator": "QEMU (mac99)",
+   "colors": [
+    "#00a0c6",
+    "#e0f7fa",
+    "#00a0c6"
+   ],
+   "extensions": [
+    ".iso",
+    ".img",
+    ".qcow2",
+    ".toast",
+    ".cdr"
+   ],
+   "bios": [],
+   "standalone": false,
+   "notes": "EXPERIMENTAL. Funciona, pero una Pi 2 es ~100 veces mas lenta que un iMac G3: Mac OS 9 tarda decenas de minutos en arrancar.",
+   "perf": 1,
+   "binary": [
+    "qemu-system-ppc"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "hp85",
+   "name": "HP-85",
+   "maker": "Hewlett-Packard",
+   "year": "1980",
+   "cpu": "HP Capricorn @ 625 kHz",
+   "emulator": "MAME",
+   "colors": [
+    "#5d4037",
+    "#ffcc80",
+    "#5d4037"
+   ],
+   "extensions": [
+    ".tap",
+    ".hti",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "mame/hp85.zip",
+     "desc": "ROM de MAME 'hp85'",
+     "required": true
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 4,
+   "binary": [
+    "mame"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "hp42",
+   "name": "HP-42S (calculadora RPN)",
+   "maker": "Hewlett-Packard",
+   "year": "1988",
+   "cpu": "Saturn",
+   "emulator": "Free42",
+   "colors": [
+    "#3e2723",
+    "#ff9800",
+    "#3e2723"
+   ],
+   "extensions": [
+    ".raw"
+   ],
+   "bios": [],
+   "standalone": true,
+   "notes": "Simulador libre, sin ROMs.",
+   "perf": 5,
+   "binary": [
+    "free42bin",
+    "free42dec"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "dragon",
+   "name": "Dragon 32 / 64",
+   "maker": "Dragon Data",
+   "year": "1982",
+   "cpu": "Motorola 6809E @ 0,89 MHz",
+   "emulator": "XRoar",
+   "colors": [
+    "#1a237e",
+    "#ef5350",
+    "#1a237e"
+   ],
+   "extensions": [
+    ".cas",
+    ".wav",
+    ".vdk",
+    ".dsk",
+    ".dmk",
+    ".rom",
+    ".ccc",
+    ".bin",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "dragon/d32.rom",
+     "desc": "ROM del Dragon 32",
+     "required": true
+    },
+    {
+     "file": "dragon/d64_1.rom",
+     "desc": "ROM 1 del Dragon 64 - opcional",
+     "required": false
+    },
+    {
+     "file": "dragon/d64_2.rom",
+     "desc": "ROM 2 del Dragon 64 - opcional",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 5,
+   "binary": [
+    "xroar"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "coco",
+   "name": "Tandy Color Computer (CoCo)",
+   "maker": "Tandy / Radio Shack",
+   "year": "1980",
+   "cpu": "Motorola 6809E",
+   "emulator": "XRoar",
+   "colors": [
+    "#b71c1c",
+    "#eeeeee",
+    "#b71c1c"
+   ],
+   "extensions": [
+    ".cas",
+    ".wav",
+    ".dsk",
+    ".dmk",
+    ".rom",
+    ".ccc",
+    ".bin",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "coco/bas13.rom",
+     "desc": "Color BASIC 1.3",
+     "required": true
+    },
+    {
+     "file": "coco/extbas11.rom",
+     "desc": "Extended Color BASIC 1.1",
+     "required": false
+    },
+    {
+     "file": "coco/disk11.rom",
+     "desc": "Disk BASIC 1.1 (para .dsk)",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 5,
+   "binary": [
+    "xroar"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "trs80",
+   "name": "Tandy TRS-80 Model I / III",
+   "maker": "Tandy / Radio Shack",
+   "year": "1977",
+   "cpu": "Zilog Z80 @ 1,77 MHz",
+   "emulator": "MAME",
+   "colors": [
+    "#424242",
+    "#bdbdbd",
+    "#424242"
+   ],
+   "extensions": [
+    ".cas",
+    ".cmd",
+    ".dsk",
+    ".dmk",
+    ".jv1",
+    ".jv3",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "mame/trs80l2.zip",
+     "desc": "ROM de MAME 'trs80l2' (Model I)",
+     "required": true
+    },
+    {
+     "file": "mame/trs80m3.zip",
+     "desc": "ROM de MAME 'trs80m3' (Model III, para discos)",
+     "required": false
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 4,
+   "binary": [
+    "mame"
+   ],
+   "dirs": false
+  },
+  {
+   "id": "osborne",
+   "name": "Osborne 1",
+   "maker": "Osborne Computer",
+   "year": "1981",
+   "cpu": "Zilog Z80A @ 4 MHz",
+   "emulator": "MAME",
+   "colors": [
+    "#5d6d3c",
+    "#e0e0c0",
+    "#5d6d3c"
+   ],
+   "extensions": [
+    ".img",
+    ".dsk",
+    ".imd",
+    ".td0",
+    ".zip"
+   ],
+   "bios": [
+    {
+     "file": "mame/osborne1.zip",
+     "desc": "ROM de MAME 'osborne1'",
+     "required": true
+    }
+   ],
+   "standalone": true,
+   "notes": "",
+   "perf": 4,
+   "binary": [
+    "mame"
+   ],
+   "dirs": false
+  }
+ ]
+}

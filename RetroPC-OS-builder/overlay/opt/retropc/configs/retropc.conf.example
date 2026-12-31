@@ -1,0 +1,9 @@
+# Copia este archivo a  share/system/retropc.conf  para personalizar.
+# MSX_MACHINE=Philips_NMS_8250        # maquina openMSX por defecto (requiere BIOS reales)
+# MSX_DISK_MACHINE=Panasonic_FS-A1GT  # maquina usada al abrir .dsk
+# MAC_W=640 ; MAC_H=480 ; MAC_RAM_MB=32
+# IMAC_RAM_MB=256
+# MAME_VIDEO=soft                     # si MAME va mal con 'accel'
+# XROAR_MACHINE=dragon64
+# TERM_FONT=20                        # tamano de letra del Altair (terminal)
+# RETROPC_HOTKEY_CODES=314,315        # codigos evdev de SELECT,START si tu mando es raro
